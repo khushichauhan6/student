@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A student developer portfolio." />
+  <title>Khushi Chauhan | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">KC<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">STUDENT DEVELOPER · PORTFOLIO</p>
+        <h1>Hi, I'm <span>Khushi Chauhan.</span></h1>
+        <h2>I build simple, useful things for the web.</h2>
+        <p class="intro">I'm a student developer interested in programming, web development, and building practical projects that solve everyday problems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Developer illustration">
+        <div class="orb"></div>
+        <div class="code-window">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <pre><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Khushi"</span>,
+  skills: [<span class="code-green">"HTML"</span>,
+           <span class="code-green">"CSS"</span>,
+           <span class="code-green">"Python"</span>],
+  mindset: <span class="code-green">"Keep learning"</span>
+};</pre>
+        </div>
+        <span class="floating-tag tag-one">Curious mind ✦</span>
+        <span class="floating-tag tag-two">Building & learning</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Learning by <span>building.</span></h2></div>
+      <p class="section-text">I enjoy turning ideas into working projects, learning new technologies, and improving my problem-solving skills. This portfolio is a small collection of what I'm learning and creating.</p>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">MY TOOLKIT</p><h2>Skills I'm working with</h2></div>
+      <div class="skills-grid">
+        <div class="skill"><span>01</span><h3>HTML</h3><p>Semantic page structure</p></div>
+        <div class="skill"><span>02</span><h3>CSS</h3><p>Responsive layouts and styling</p></div>
+        <div class="skill"><span>03</span><h3>Python</h3><p>Programming fundamentals</p></div>
+        <div class="skill"><span>04</span><h3>JavaScript</h3><p>Interactive web experiences</p></div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects & experiments</h2></div>
+      <article class="project-card">
+        <div class="project-icon">₹</div>
+        <div class="project-content">
+          <p class="project-label">FEATURED PROJECT</p>
+          <h3>AI Finance Manager</h3>
+          <p>A concept project for organizing personal finances, tracking expenses, and presenting useful money insights through a clean dashboard.</p>
+          <div class="chips"><span>HTML</span><span>CSS</span><span>Python</span><span>Java</span></div>
+        </div>
+        <span class="project-arrow">↗</span>
+      </article>
+      <p class="hint">Add your GitHub repository links here as you publish more projects.</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-panel">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have an idea or opportunity?</h2>
+        <p>I'd be happy to connect, collaborate, and learn something new.</p>
+        <a class="button primary" href="mailto:your-email@example.com">Email me ↗</a>
+        <p class="contact-note">Replace the sample email and social links with your own details.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Khushi Chauhan</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
